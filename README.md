@@ -12,7 +12,7 @@
 
 Founder of **ZhenXiang (Wuxi) Technology Co., Ltd.**（帧象（无锡）科技有限公司）, building **[ZX-Codec](https://github.com/7owel/ZX-Codec)** — an offline, bit-exact lossless codec family for high-bit-depth imaging, 16-bit straight-alpha video, 32-bit float HDR, camera RAW, and 3D volumes.
 
-### Flagship Project · [ZX-Codec v2.0.0](https://github.com/7owel/ZX-Codec)
+### Flagship Project · [ZX-Codec](https://github.com/7owel/ZX-Codec)
 
 - **Windows Desktop Suite & 7 Creative Plug-ins** — Native viewer, player, system thumbnails, QuickLook support, and plug-ins for Photoshop, DaVinci Resolve, Premiere Pro, After Effects, Media Encoder, Blender, and Cinema 4D
 - **Python SDK (`zx-codec`)** — Prebuilt Windows x64 and Linux x86-64 wheels (`pip install zx-codec`) with multi-core CPU decoding, zero-VRAM overhead, and PyTorch DataLoader integration
